@@ -1,0 +1,190 @@
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.header h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.header p {
+  margin: 0;
+  color: #dbeafe;
+}
+
+.container {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.card,
+.result-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+.card h2,
+.result-card h2 {
+  margin-top: 0;
+  color: #172554;
+}
+
+.upload-box {
+  border: 2px dashed #93c5fd;
+  padding: 25px;
+  border-radius: 10px;
+  background: #eff6ff;
+}
+
+.file-name {
+  color: #166534;
+  font-weight: 600;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  resize: vertical;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+textarea:focus {
+  outline: 2px solid #3b82f6;
+  border-color: #3b82f6;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.result-card {
+  text-align: center;
+}
+
+.score {
+  font-size: 55px;
+  font-weight: bold;
+  color: #16a34a;
+  margin-top: 20px;
+}
+
+.score-label {
+  color: #64748b;
+}
+
+.progress {
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #16a34a;
+  transition: width 0.4s ease;
+}
+
+.skill-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  text-align: left;
+  margin-top: 30px;
+}
+
+.skill-section h3 {
+  color: #172554;
+}
+
+.skill-section li {
+  margin-bottom: 8px;
+}
+
+.extra-skills {
+  margin-top: 25px;
+  text-align: left;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+}
+
+@media (max-width: 600px) {
+  .skill-section {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+}
+
+.score-box {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.score-box h3 {
+  color: #172554;
+  margin-top: 0;
+}
+
+.semantic-score {
+  font-size: 55px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-top: 20px;
+}
+
+.semantic-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  transition: width 0.4s ease;
+}
